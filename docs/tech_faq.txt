@@ -1,0 +1,29 @@
+Q: What is Python?
+A: Python is a high-level, interpreted, general-purpose programming language. It emphasizes code readability and simplicity. Python supports multiple programming paradigms including procedural, object-oriented, and functional programming.
+
+Q: What is machine learning?
+A: Machine learning is a subset of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed. It focuses on developing algorithms that can access data and use it to learn for themselves.
+
+Q: What is a REST API?
+A: A REST (Representational State Transfer) API is an architectural style for building web services. It uses standard HTTP methods like GET, POST, PUT, and DELETE to interact with resources. REST APIs are stateless, meaning each request contains all information needed to process it.
+
+Q: What is the difference between SQL and NoSQL databases?
+A: SQL databases are relational, use structured schemas, and are great for complex queries (e.g., MySQL, PostgreSQL). NoSQL databases are non-relational, handle unstructured data, and offer horizontal scalability (e.g., MongoDB, Redis). Choose SQL for transactions and NoSQL for large-scale, flexible data.
+
+Q: What is Docker?
+A: Docker is a platform for developing, shipping, and running applications in containers. Containers package code and its dependencies together, ensuring the application runs consistently across different computing environments.
+
+Q: What is the difference between deep learning and machine learning?
+A: Machine learning uses algorithms to parse data and make decisions. Deep learning is a subset of machine learning that uses multi-layered neural networks to learn from large amounts of data. Deep learning typically requires more data and computing power but achieves higher accuracy on complex tasks like image recognition.
+
+Q: What is an API key?
+A: An API key is a unique identifier used to authenticate requests made to an API. It acts like a password, ensuring only authorized users or applications can access the service. API keys should be kept secret and never shared publicly.
+
+Q: What is version control?
+A: Version control is a system that records changes to files over time so you can recall specific versions later. Git is the most popular version control system. Platforms like GitHub and GitLab host repositories where teams can collaborate on code.
+
+Q: What is cloud computing?
+A: Cloud computing is the delivery of computing services—including servers, storage, databases, networking, and software—over the internet ("the cloud"). Major providers include AWS, Google Cloud, and Microsoft Azure. It offers flexible resources and economies of scale.
+
+Q: What is a neural network?
+A: A neural network is a computing system inspired by the human brain's structure. It consists of interconnected nodes (neurons) organized in layers. Data flows through input, hidden, and output layers, with each connection having a weight that adjusts during training to improve accuracy.
